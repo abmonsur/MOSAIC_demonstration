@@ -1,0 +1,7 @@
+{
+  "name": "mosaic-showcase",
+  "private": true,
+  "scripts": {
+    "build": "node --check demo/story.js && node --check demo/game.js && node build.mjs"
+  }
+}

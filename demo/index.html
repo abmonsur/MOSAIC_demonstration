@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mosaic · Harbor Watch</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="story.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><i></i>MOSAIC</div>
+<nav><button id="play">Play puzzle</button><button id="explore">Explore workflow</button></nav>
+<button id="reset">↺ &nbsp; Reset</button>
+</div></header>
+<main class="wrap">
+<div class="title"><div><small>STORY PUZZLE &nbsp; / &nbsp; 01</small><h1>Harbor Watch</h1></div>
+<span>Single-player demo · Precomputed content</span></div>
+<div class="layout">
+<aside>
+<section><small>01 &nbsp; / &nbsp; SOURCE TEXT</small><h2>Read the story</h2><div id="story"></div></section>
+<section><small>02 &nbsp; / &nbsp; EVENTS</small><h2>Choose an action</h2><div id="actions"></div></section>
+<section id="library"><small>03 &nbsp; / &nbsp; ARGUMENT LIBRARY</small><h2>Reusable cards</h2><div id="cards"></div></section>
+</aside>
+<section id="board">
+<div class="bar"><h2>Puzzle board</h2><span id="progress"></span></div>
+<div class="canvas">
+<div id="graph">
+<div id="action"></div>
+</div>
+</div>
+<div class="bar footer"><span role="status" id="status"></span><button id="check">Check puzzle</button></div>
+</section>
+<section id="workflow" hidden>
+<h2>From text to puzzle</h2>
+<p>In the research workflow, a text model identifies actions and their roles. Here the records are hand-written. Choose either action to trace its example.</p>
+<div class="trace">
+<div><small>EVENT RECORD</small><dl id="fields"></dl></div>
+<div><small>ILLUSTRATIVE SCENE</small><img id="art" alt=""></div>
+</div>
+<h3>How the scene is composed</h3><p id="description"></p>
+<h3>How the puzzle is built</h3>
+<p>The image index pairs the whole scene with its action. The four role values become reusable cards. Words shared across events need only one card.</p>
+<div id="pieces"></div>
+<button id="try">Play this event →</button>
+</section>
+</div>
+<p class="note">Fictional story · Original SVG illustrations · No live model calls</p>
+</main>
+</body></html>
